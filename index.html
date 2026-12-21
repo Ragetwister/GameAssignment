@@ -2,9 +2,24 @@
 <html class="no-js" lang="">
 
 <head>
+
+  <style>
+    h1 {
+      position: absolute;
+      top: 230px;
+      right: 850px;
+    }
+     form {
+      position: absolute;
+      top: 280px;
+       right: 800px;
+    }
+
+  </style>
+
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title></title>
+  <title>Rock Paper Scissor</title>
   <link rel="stylesheet" href="css/style.css">
   <meta name="description" content="">
 
@@ -24,10 +39,57 @@
 
 <body>
 
-  <!-- Add your site or application content here -->
-  <p>Hello world! This is HTML5 Boilerplate.</p>
+<!--Name field for identification-->
+<h1>Write your name</h1>
+  <form>
+  <label for="name">Enter your name</label>
+  <input type="text" id="name" name="name" required>
+  <input type="button" value="Submit">
+</form>
+
+<section class="game">
+      <!--Title-->
+      <div class="title">Rock Paper Scissor</div>
+        <!--Display Score of Player and Computer-->
+
+
+      <div class="score">
+        <div class="playerScore">
+            <h2>Player</h2>
+            <p class="p-count count">0</p>
+
+        </div>
+        <div class="computerScore">
+          <h2>Computer</h2>
+          <p class="c-count count">0</p>
+
+        </div>
+      </div>
+
+      <div class="move">Choose your move</div>
+
+        <!--Options available to player to play-->
+      <div class="options">
+        <button class="rock">Rock</button>
+        <button class="paper">Paper</button>
+        <button class="scissor">Scissor</button>
+        <button class="gun">Gun</button>
+      </div>
+
+        <!--Result of game-->
+      <div class="result"></div>
+
+        <!--Restart the Game-->
+      <button class="restart"></button>
+
+
+    </section>
+
+
   <script src="js/app.js"></script>
+
 
 </body>
 
 </html>
+
