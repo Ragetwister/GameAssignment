@@ -13,12 +13,7 @@
 
 
 // Press submit button after a valid name (2 or more letters) and then hide the form, header and button while sending it to API
-  let button = document.querySelector("button");
-  let header = document.querySelector("h1");
-  let form = document.querySelector("form");
-
-button.addEventListener("click", () => {
-  button.classList.add("hide");
-  header.textContent = "";
-  form.textContent = "";
-})
+function change(){
+  document.getElementById("SubmitButton").style.display = "none";
+}
+// console.log("hello World!");

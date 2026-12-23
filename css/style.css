@@ -249,6 +249,31 @@ textarea {
   display: none;
 }
 
+.restart {
+  display: flow;
+  margin-top: 1rem;
+  padding: 1rem;
+  background: coral;
+  outline: none;
+  border: black;
+  border-radius: 10px;
+  cursor: pointer;
+  top: 600px;
+  left: 925px;
+  position: absolute ;
+}
+
+.result {
+  display: block;
+  position: absolute;
+  top: -20px;
+  right: 0px;
+  width: 300px;
+  height: 100px;
+  background: black;
+  color: forestgreen;
+  cursor: pointer;
+}
 
 *{
     padding: 0;
@@ -284,7 +309,7 @@ textarea {
   z-index: 1;
 }
 
-.p-count,.c-count{
+.player-count,.computer-count,.draw-count{
   text-align: center;
   font-size: 1.5rem;
   margin-top: 1rem;
@@ -303,8 +328,7 @@ textarea {
   border-radius: 10px;
   background: red;
   outline: none;
-  border-color: gray;
-  border: none;
+  border: none gray;
   cursor: pointer;
 }
 
@@ -313,16 +337,7 @@ textarea {
   font-weight: bold;
 }
 
-.restart {
-  display: none;
-  margin-top: 2rem;
-  padding: 1rem;
-  background: gray;
-  outline: none;
-  border: none;
-  border-radius: 10px;
-  cursor: pointer;
-}
+
 
 .result{
   margin-top: 20px;
