@@ -1,7 +1,6 @@
-
-
 const API_URL = "https://script.google.com/macros/s/" +
   "AKfycbzxfEKoIwmdAuN5RjSJU4zKCvVlsEoNSyZslET19H0LDYM3atgEI54QhB-uJYlQ6C5fzw/exec";
+
 
 async function submitScore(name, score) {
   const playerData = {
@@ -34,13 +33,9 @@ async function getScoreboard() {
     const scores = await response.json();
 // Sort from highest to lowest.
     scores.sort((a, b) => b.score - a.score);
-    console.log(scores);
     return scores;
   } catch (error) {
     console.error(error.message);
     return null;
   }
 }
-
-
-getScoreboard();

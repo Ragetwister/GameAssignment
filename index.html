@@ -3,19 +3,8 @@
 
 <head>
 
-  <style>
-    h1 {
-      position: absolute;
-      top: 230px;
-      right: 850px;
-    }
-     form {
-      position: absolute;
-      top: 280px;
-       right: 800px;
-    }
 
-  </style>
+
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -39,66 +28,57 @@
 
 <body>
 
-<!--Name field for identification-->
-<div id="SubmitButton">
-  <p id="status"></p>
-  <h1>Write your name</h1>
-  <form>
-  <label for="validSubmitName">Enter your name</label>
-  <input type="text" id="validSubmitName" name="name" required>
-  <button onclick="change()">Submit</button>
-</form>
-
-</div>
-<section class="game">
-      <!--Title-->
-      <div class="title">Rock Paper Scissor</div>
-        <!--Display Score of Player and Computer-->
 
 
-      <div class="score">
-        <div class="playerScore">
-            <h2>Player</h2>
-            <p class="player-count count">0</p>
 
-        </div>
-        <div class="drawScore">
-        <h2>Draw</h2>
-        <p class="draw-count count">0</p>
-      </div>
-        <div class="computerScore">
-          <h2>Computer</h2>
-          <p class="computer-count count">0</p>
-
-        </div>
-
-      </div>
-
-      <div class="move">Choose your move</div>
-
-        <!--Options available to player to play-->
-      <div class="options">
-        <button class="rock">Rock</button>
-        <button class="paper">Paper</button>
-        <button class="scissor">Scissor</button>
-        <button class="gun">Gun</button>
-      </div>
-
-        <!--Result of game-->
-      <div class="result">
-      <button class="result">End Game</button>
-      </div>
-        <!--Restart the Game-->
-  <div>
-  <button class="restart">Restart</button>
-  </div>
-
-  <p id="score">Score: 0</p>
-  <p id="feedbackText"></p>
-
-</section>
+ <!-- Title -->
+  <h1>Rock Paper Scissors</h1>
 
 
+
+
+
+    <h2>Player</h2>
+    <p id="player-choice">Waiting for choice...</p>
+
+
+
+    <h2>Computer</h2>
+    <p id="computer-choice">Waiting for choice...</p>
+
+
+ <p id="feedbackText"></p>
+    <h2>Score</h2>
+    <p>Player: <span id="score">0</span></p>
+
+
+
+
+    <h2>Choose your move</h2>
+    <button id="Rock">Rock</button>
+    <button id="Paper">Paper</button>
+    <button id="Scissors">Scissors</button>
+    <button id="Gun">Gun</button>
+
+
+
+    <h2 id="result">Waiting for game...</h2>
+
+
+ <br>
+ <p id="status"></p>
+ <button id="restart">Play Again!</button>
+
+ <p>Write your name!</p>
+
+ <input type="text" id="playerName">
+ <button id="submitScore">Submit Score</button>
+
+
+
+ <p id="scoreboard">Loading Scores...</p>
+
+  <script src="js/scoreboard.js"></script>
   <script src="js/app.js"></script>
 
 
