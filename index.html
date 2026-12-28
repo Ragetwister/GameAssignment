@@ -41,10 +41,11 @@
 
 <!--Name field for identification-->
 <div id="SubmitButton">
+  <p id="status"></p>
   <h1>Write your name</h1>
   <form>
-  <label for="name">Enter your name</label>
-  <input type="text" id="name" name="name" required>
+  <label for="validSubmitName">Enter your name</label>
+  <input type="text" id="validSubmitName" name="name" required>
   <button onclick="change()">Submit</button>
 </form>
 
@@ -91,6 +92,9 @@
   <div>
   <button class="restart">Restart</button>
   </div>
+
+  <p id="score">Score: 0</p>
+  <p id="feedbackText"></p>
 
 </section>
 
