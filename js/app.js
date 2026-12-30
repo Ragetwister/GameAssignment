@@ -249,7 +249,7 @@ function endGame() {
 
 
 
-// LEADERBOARD / API
+// LEADERBOARD
 
 
 // give me the leaderboard
@@ -269,7 +269,7 @@ async function showScoreboard() {
 
 
 
-// INITIALIZATION
+// RESTART
 
 
 // Self explanatory, it blows up the moon
