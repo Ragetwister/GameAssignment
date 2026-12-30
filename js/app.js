@@ -39,6 +39,8 @@ const restartButton = document.getElementById("restart");
 const validNameSubmit = document.getElementById("playerName");
 const submitButton = document.getElementById("submitScore");
 const statusText = document.getElementById("status");
+const nameHere = document.getElementById("nameHere");
+const pickMove = document.getElementById("pickMove");
 
 
 
@@ -194,6 +196,7 @@ function restartGame() {
   validNameSubmit.hidden = true;
   submitButton.hidden = true;
   restartButton.hidden = true;
+  nameHere.hidden = true;
 
   statusText.hidden = false;
 
@@ -237,6 +240,8 @@ function endGame() {
   restartButton.hidden = false;
   validNameSubmit.hidden = false;
   submitButton.hidden = false;
+  nameHere.hidden = false;
+  pickMove.hidden = true;
 
   // Surely my high score isnt gonna be 15?
   scoreDisplay.innerText = playerScore;
